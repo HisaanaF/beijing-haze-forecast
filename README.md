@@ -16,8 +16,9 @@ Loading, column standardisation, imputation, merging on timestamp, exploratory a
 
 ## Data
 The two dataset files are included in this repository. Both are by Song Chen, from the UCI Machine Learning Repository, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
-- [Beijing Multi-Site Air Quality](https://doi.org/10.24432/C5RK5G) (Changping station file)
-- [Beijing PM2.5](https://doi.org/10.24432/C5JS49) (2010–2014)
+Files in this repository:
+- [Changping air quality data](PRSA_Data_Changping_20130301-20170228.xlsx)
+- [Beijing PM2.5 data, 2010–2014](PRSA_data_2010.1.1-2014.12.31.csv)
 
 ## How to run
 1. `pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn scipy openpyxl`
