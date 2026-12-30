@@ -1,2 +1,25 @@
-# beijing-haze-forecast
-Built a pipeline to forecast Beijing haze 6 hours ahead from air quality and weather data. Random Forest reached 0.72 F1 on haze hours vs 0.68 for a no-change baseline, using a time-based train/test split.
+# Forecasting Haze in Beijing
+
+Predicts whether there will be haze (PM2.5 > 150 µg/m³) 6 hours ahead, using air quality and weather data. Data Engineering course project by a team of 4.
+
+## Pipeline
+Loading, column standardisation, imputation, merging on timestamp, exploratory analysis, feature engineering, SMOTE (training data only) and classification. The split is time-based: earlier data for training, later data for testing.
+
+## Results (haze class unless stated)
+| Model | Recall | Precision | F1 | Macro F1 |
+|---|---|---|---|---|
+| Baseline (no change) | 0.67 | 0.69 | 0.68 | 0.82 |
+| Logistic Regression | 0.88 | 0.50 | 0.64 | 0.78 |
+| Random Forest | 0.77 | 0.67 | 0.72 | 0.83 |
+
+**Limitation:** the test period covers only the last few months of 2014.
+
+## Data
+The two dataset files are included in this repository. Both are by Song Chen, from the UCI Machine Learning Repository, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+- [Beijing Multi-Site Air Quality](https://doi.org/10.24432/C5RK5G) (Changping station file)
+- [Beijing PM2.5](https://doi.org/10.24432/C5JS49) (2010–2014)
+
+## How to run
+1. `pip install pandas numpy matplotlib seaborn scikit-learn imbalanced-learn scipy openpyxl`
+2. Open the notebook in Google Colab or Jupyter.
+3. In Colab, upload both data files. In Jupyter, remove `/content/` from the two file paths.
