@@ -1,14 +1,6 @@
-This project was completed for the Data Engineering course at Ajman University 
-
-**Team members:**
-- Hisaana Fathima
-- Haleema Hafi
-- Shaza Fathima
-- Seren Tareq
-
 # Forecasting Haze in Beijing
 
-Predicts whether there will be haze (PM2.5 > 150 µg/m³) 6 hours ahead, using air quality and weather data. Data Engineering course project by a team of 4.
+Predicts whether there will be haze (PM2.5 > 150 µg/m³) 6 hours ahead, using air quality and weather data. Data Engineering course project by Hisaana Fathima, Haleema Hafi, Shaza Fathima, Seren Tareq
 
 ## Pipeline
 Loading, column standardisation, imputation, merging on timestamp, exploratory analysis, feature engineering, SMOTE (training data only) and classification. The split is time-based: earlier data for training, later data for testing.
